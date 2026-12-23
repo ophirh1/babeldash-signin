@@ -34,14 +34,14 @@ th{color:var(--text2);font-weight:600}
 <main>
 <p class="brand"><b>●</b> Apex Dash</p>
 <h1>Privacy policy</h1>
-<p class="m">Effective 24 November 2026. Applies to the Apex Dash app for Android (<code>dev.apexdash.app</code>) and iPhone.</p>
+<p class="m">Effective 23 December 2026. Applies to the Apex Dash app for Android (<code>dev.apexdash.app</code>) and iPhone.</p>
 
 <p>Apex Dash is a motorcycle app: it shows Android Auto on the bike's dashboard, records your rides and helps you plan trips. It is made by an independent developer, the one named on its Google Play and App Store pages ("we" below). This page says what the app keeps, what it sends, to whom and why.</p>
 
 <div class="box">
 <strong>In short</strong>
 <ul>
-<li>Your rides, tracks, trips, photos and the bike's details stay on your phone.</li>
+<li>Your rides, tracks, trips, photos and the bike's details stay on your phone, unless you turn on backups to your own Google Drive.</li>
 <li>The app checks in with our server so we can see which phones run it, fix crashes and see what is used. That check-in never includes your position, a track, the bike's VIN or anything you typed, except the rider name you choose to set.</li>
 <li>Optional features send what they need to work (a riding group gets your position, a trip plan sends its stops to a route planner), and only while you use them.</li>
 <li>No ads, no selling or sharing of your data for advertising, no tracking across other apps or sites.</li>
@@ -54,7 +54,7 @@ th{color:var(--text2);font-weight:600}
 <li><strong>Trips</strong> you plan, and the <strong>photos</strong> the trip diary shows: it reads the photos you took during a ride to lay them on the map, on the phone. Nothing is copied or uploaded.</li>
 <li><strong>The bike:</strong> what the dashboard reports (its name, size and, in the protocol log, its VIN), and the head-unit certificate.</li>
 <li><strong>Settings</strong>, your emergency contact, sign-in tokens for the gate, and logs.</li>
-<li><strong>Backups</strong> are files you save or share yourself, to a place you pick. We never receive them.</li>
+<li><strong>Backups:</strong> on Android the app saves a backup about once a week in the phone's Downloads, in the folder Apex Dash. You can switch this off. You can also save or share a backup yourself, to a place you pick. Backups to Google Drive are described below. We never receive any of them.</li>
 </ul>
 
 <h2>What leaves your phone, and to whom</h2>
@@ -93,7 +93,17 @@ th{color:var(--text2);font-weight:600}
 <h3>6. Crash detection (optional, off until you turn it on)</h3>
 <p>It is an advisory feature, not a safety device, and no one monitors it. After a suspected fall it asks if you are OK; if you don't answer, your last position goes to your riding group (above). The app never sends a text message by itself: it can open your messages app with a text to the one contact you chose, and you decide whether to send it. Nothing goes to us or to any emergency service.</p>
 
-<h3>7. Sharing</h3>
+<h3>7. Backups to your Google Drive (optional, Android, off until you turn it on)</h3>
+<p>If you turn this on and sign in with Google, the app puts a backup in a folder called "Apex Dash backups" in <strong>your own Google Drive</strong>, about once a week.</p>
+<ul>
+<li><strong>What is in it:</strong> your rides with their GPS tracks, your trips, the head-unit certificate, and your settings, including your rider name, emergency contact and home position. Your photos and the gate's sign-in are not in it.</li>
+<li><strong>What the app can reach:</strong> only the files it put in your Drive itself. It cannot see anything else there.</li>
+<li><strong>Who gets it:</strong> it goes from your phone straight to Google. It does not pass through our server and we cannot read it. Google's privacy policy covers what is in your Drive.</li>
+<li><strong>How long:</strong> the app keeps each phone's four newest automatic backups and deletes its older ones. Turning this off stops new backups and leaves the files already there, which you can delete in Drive. You can also remove the app's access in your Google Account.</li>
+</ul>
+<p>Apex Dash's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements. It is used only to save, list and restore your backups.</p>
+
+<h3>8. Sharing</h3>
 <p>When you share a ride, a trip or a backup, it goes to the one app or person you pick, and nowhere else.</p>
 
 <h2>Permissions and why the app asks</h2>
@@ -102,7 +112,7 @@ th{color:var(--text2);font-weight:600}
 <tbody>
 <tr><td>Location, including in the background</td><td>Recording rides (speed, distance, track), including rides that start by themselves when the bike turns on with the phone in a pocket; riding together; rain ahead.</td></tr>
 <tr><td>Nearby devices, Bluetooth and Wi-Fi</td><td>Finding and connecting to the bike's dashboard.</td></tr>
-<tr><td>Notifications</td><td>Showing that a ride or the bridge is running, and the crash check.</td></tr>
+<tr><td>Notifications</td><td>Showing that a ride or the bridge is running, the crash check, and a backup that keeps failing.</td></tr>
 <tr><td>Photos</td><td>The trip diary, read on the phone only.</td></tr>
 <tr><td>Camera (iPhone)</td><td>Scanning a riding group's code.</td></tr>
 <tr><td>Motion sensors</td><td>Lean angle and crash detection.</td></tr>
@@ -116,7 +126,7 @@ th{color:var(--text2);font-weight:600}
 <h2>Your choices</h2>
 <ul>
 <li>Every optional feature can be switched off in Settings.</li>
-<li>Uninstalling the app deletes everything it kept on the phone. Backups you saved elsewhere are yours to delete.</li>
+<li>Uninstalling the app deletes everything it kept on the phone. Backups in Downloads, in your Google Drive or anywhere else you saved them stay, and are yours to delete.</li>
 <li>To have us delete what our server holds about your install, or to ask anything about this policy, contact us below. Tell us the install ID from Settings → This install.</li>
 </ul>
 

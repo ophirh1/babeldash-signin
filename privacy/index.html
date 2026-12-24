@@ -34,14 +34,14 @@ th{color:var(--text2);font-weight:600}
 <main>
 <p class="brand"><b>●</b> Apex Dash</p>
 <h1>Privacy policy</h1>
-<p class="m">Effective 23 December 2026. Applies to the Apex Dash app for Android (<code>dev.apexdash.app</code>) and iPhone.</p>
+<p class="m">Effective 24 December 2026. Applies to the Apex Dash app for Android (<code>dev.apexdash.app</code>) and iPhone.</p>
 
 <p>Apex Dash is a motorcycle app: it shows Android Auto on the bike's dashboard, records your rides and helps you plan trips. It is made by an independent developer, the one named on its Google Play and App Store pages ("we" below). This page says what the app keeps, what it sends, to whom and why.</p>
 
 <div class="box">
 <strong>In short</strong>
 <ul>
-<li>Your rides, tracks, trips, photos and the bike's details stay on your phone, unless you turn on backups to your own Google Drive.</li>
+<li>Your rides, tracks, trips, photos and the bike's details stay on your phone, unless you turn on backups to your own Google Drive or share something yourself.</li>
 <li>The app checks in with our server so we can see which phones run it, fix crashes and see what is used. That check-in never includes your position, a track, the bike's VIN or anything you typed, except the rider name you choose to set.</li>
 <li>Optional features send what they need to work (a riding group gets your position, a trip plan sends its stops to a route planner), and only while you use them.</li>
 <li>No ads, no selling or sharing of your data for advertising, no tracking across other apps or sites.</li>
@@ -75,11 +75,12 @@ th{color:var(--text2);font-weight:600}
 
 <h3>2. Riding together (optional)</h3>
 <p>While you are in a riding group, your position, speed, heading and rider name go to the group's message server (an MQTT broker), <strong>encrypted with the group's code</strong>: the broker passes them on but cannot read them, and only the riders who joined with the code can. If you set off a crash alert, your last position goes to the group the same way. Leave the group or stop the ride and it stops.</p>
+<p><strong>Group ride recap:</strong> after a ride in a group you can share your route with the group, one ride at a time. Nothing goes out until you tap Share. The group then gets your route, your stops of 5 minutes or more, the distance, the times and your rider name, but not your speed or lean. The first and last 500 m are left off unless you change that in Settings. It is encrypted with the group's code and kept on the same message server for a week. If nobody in the group opens a recap after that week, the encrypted copy stays until somebody does. You can take your route back at any time. A rider who already opened the recap may still have a copy, and a picture somebody already shared cannot be taken back.</p>
 
 <h3>3. Maps, trips and weather</h3>
 <ul>
 <li><strong>Map tiles</strong> come from OpenStreetMap, or from Esri for the satellite view. Their servers see which area you look at, not your track.</li>
-<li><strong>Planning a trip</strong> sends its stops' coordinates to OpenStreetMap-based route planners (FOSSGIS Valhalla and OSRM), place and fuel-station search to OpenStreetMap Nominatim, and the route's points to Open-Meteo for the forecast and elevation.</li>
+<li><strong>Planning a trip</strong> sends its stops' coordinates to OpenStreetMap-based route planners (FOSSGIS Valhalla and OSRM), place search to OpenStreetMap Nominatim, and the route's points to Open-Meteo for the forecast and elevation.</li>
 <li><strong>Navigate</strong> hands the stops to Google Maps or Waze, as any map link would. Importing a Google My Maps link downloads that map from Google.</li>
 <li><strong>Rain ahead</strong> (Israel) downloads radar images from the Israel Meteorological Service. Your position is not sent: the app compares the radar with your route on the phone.</li>
 </ul>
